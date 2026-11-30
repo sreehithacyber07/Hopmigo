@@ -122,13 +122,13 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 
 ## Public site and guests
 
-**27.** Public home page with a fictional example journey.
+**27.** Public landing page: one promise and three choices (Explore journeys, Sign up, Sign in).
 
-![Public home page with a fictional example journey.](../assets/screenshots/27-public-home-desktop.png)
+![Public landing page: one promise and three choices.](../assets/screenshots/27-public-home-desktop.png)
 
-**28.** How Hopmigo works: route matching explained.
+**28.** How Hopmigo works: route matching, including time flexibility and host approval.
 
-![How Hopmigo works: route matching explained.](../assets/screenshots/28-how-it-works-desktop.png)
+![How Hopmigo works: route matching, including time flexibility and host approval.](../assets/screenshots/28-how-it-works-desktop.png)
 
 **29.** Quick Tour, step 2: compare fictional matches.
 
@@ -142,13 +142,13 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 
 ![Discover as a guest: journey-scoped animals, no names or exact places.](../assets/screenshots/31-guest-discover-desktop.png)
 
-**32.** Public Safety & privacy page.
+**32.** Safety & privacy: identity in three stages and what is never shown.
 
-![Public Safety & privacy page.](../assets/screenshots/32-public-safety-desktop.png)
+![Safety & privacy: identity in three stages and what is never shown.](../assets/screenshots/32-public-safety-desktop.png)
 
-**33.** Public home page on a phone.
+**33.** The landing page on a phone: all three choices fit the first screen.
 
-![Public home page on a phone.](../assets/screenshots/33-public-home-phone.png)
+![The landing page on a phone: all three choices fit the first screen.](../assets/screenshots/33-public-home-phone.png)
 
 **34.** Quick Tour, step 3, on a phone: send a practice request.
 
@@ -157,3 +157,19 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 **35.** Guest Discover on a phone.
 
 ![Guest Discover on a phone.](../assets/screenshots/35-guest-discover-phone.png)
+
+**36.** The site menu: nine destinations in three groups, the current page marked.
+
+![The site menu: nine destinations in three groups, the current page marked.](../assets/screenshots/36-public-menu-desktop.png)
+
+**37.** The site menu on a phone, with Sign in and Sign up inside it.
+
+![The site menu on a phone, with Sign in and Sign up inside it.](../assets/screenshots/37-public-menu-phone.png)
+
+**38.** Help: a working search that announces how many answers match.
+
+![Help: a working search that announces how many answers match.](../assets/screenshots/38-help-search-desktop.png)
+
+**39.** Account & data: where each control lives, and the one action that needs signing in.
+
+![Account & data: where each control lives, and the one action that needs signing in.](../assets/screenshots/39-account-data-desktop.png)

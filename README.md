@@ -52,7 +52,7 @@ More: [docs/PRODUCT_OVERVIEW.md](docs/PRODUCT_OVERVIEW.md).
 |---|---|---|
 | ![Discover, journey details, requests and the Trip Room](assets/gifs/host-journey-flow.gif) | ![Quick Tour practice steps](assets/gifs/quick-tour.gif) | ![Discover, journey details and Trip Room on a phone](assets/gifs/phone-flow.gif) |
 
-All 35 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
+All 39 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
 
 ## Features
 
@@ -217,7 +217,7 @@ Hopmigo uses semantic colour tokens (warm cream and deep forest, with a lime acc
 |---|---|
 | [PRODUCT_OVERVIEW](docs/PRODUCT_OVERVIEW.md) | Who Hopmigo is for, the loop, what makes it different |
 | [FEATURES](docs/FEATURES.md) | Everything that is built |
-| [SCREENSHOT_GALLERY](docs/SCREENSHOT_GALLERY.md) | 35 screenshots and 3 animated walkthroughs |
+| [SCREENSHOT_GALLERY](docs/SCREENSHOT_GALLERY.md) | 39 screenshots and 3 animated walkthroughs |
 | [ARCHITECTURE](docs/ARCHITECTURE.md) | System and flow diagrams |
 | [TECH_STACK](docs/TECH_STACK.md) | Libraries, services and versions |
 | [ROUTE_MATCHING](docs/ROUTE_MATCHING.md) | The matching rules in full |
@@ -227,6 +227,7 @@ Hopmigo uses semantic colour tokens (warm cream and deep forest, with a lime acc
 | [SAFETY_AND_PRIVACY](docs/SAFETY_AND_PRIVACY.md) | Staged identity, location privacy, API-level privacy checks |
 | [ENGINEERING_CHALLENGES](docs/ENGINEERING_CHALLENGES.md) | Hard problems and how they were solved |
 | [DESIGN_SYSTEM](docs/DESIGN_SYSTEM.md) | Tokens, type, information design, responsive rules |
+| [PUBLIC_EXPERIENCE](docs/PUBLIC_EXPERIENCE.md) | Public site structure, navigation, history rules, UX laws and the friction audit |
 | [TESTING](docs/TESTING.md) | What is tested and the latest results |
 | [PERFORMANCE](docs/PERFORMANCE.md) | Measured page performance |
 | [DEPLOYMENT](docs/DEPLOYMENT.md) | Environments and the release process |

@@ -2,6 +2,14 @@
 
 Notable product releases. Dates are in 2026. The production source code is private, so entries describe what changed for people using Hopmigo.
 
+## 30 November — Public experience rearchitecture
+
+- **Landing page** reduced to one promise and three choices: Explore journeys, Sign up and Sign in, all inside the first screen from 320 px phones to large displays.
+- **How it works** now holds the product explanation in one place: where Hopmigo is useful, ways to start, Discover modes, route matching with time flexibility, request and acceptance, coordinating together, Smart Pools and Journey Watch. An unsupported match percentage was removed.
+- **One site menu**: nine destinations in three groups, meaningful icons, the current page marked, keyboard and Escape support, and a phone drawer.
+- **Home in one action** from every page through a breadcrumb; redirects no longer leave Back traps; new pages open at the top and Back restores your place.
+- **Distinct page designs** for Safety & privacy, Account & data, Help (with search and troubleshooting), Contact (only real channels) and the policies (version, date, contents). See [docs/PUBLIC_EXPERIENCE.md](docs/PUBLIC_EXPERIENCE.md).
+
 ## 30 November — Journey details, responsive system, public site
 
 - **Journey details** redesigned: status pill, labelled pickup and destination, a facts grid, a capacity bar with pending places, a clearer fare estimate (total, your share now, per-person share at full capacity), *Who can join* and *Trip alerts* rows, the travel group and an empty state for requests.
