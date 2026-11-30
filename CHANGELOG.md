@@ -1,0 +1,39 @@
+# Changelog
+
+Notable product releases. Dates are in 2026. The production source code is private, so entries describe what changed for people using Hopmigo.
+
+## 30 November — Journey details, responsive system, public site
+
+- **Journey details** redesigned: status pill, labelled pickup and destination, a facts grid, a capacity bar with pending places, a clearer fare estimate (total, your share now, per-person share at full capacity), *Who can join* and *Trip alerts* rows, the travel group and an empty state for requests.
+- **One Discover card** for guests and signed-in travellers, filled only with what each viewer may see.
+- **Compact dialogs** with one hierarchy: icon, heading, one sentence, key facts, actions, details behind a disclosure.
+- **Public site** reorganised so every page has one job; an interactive **Quick Tour** with fictional practice data replaces the old slides; inaccurate claims corrected.
+- **Responsive system** from 320 px to 4K: container queries, safe areas, 44 px targets, 16 px inputs on phones, reduced transparency, a collapsible sidebar with tooltips; checked on 13 viewports.
+- Discover search simplified, a faster theme-aware map picker, and named map pins from reverse geocoding.
+
+## 29 November — Vercel, safety centre, Hoppie
+
+- Hosting moved to **Vercel** at `hopmigo.vercel.app`; the previous address redirects permanently.
+- **Safety & privacy centre** redesigned; one type scale across the app.
+- Hoppie gained Small / Medium / Large sizes and stays put while the page scrolls.
+- Server-side Turnstile validation verified end to end.
+- Unified route matching and redesigned public pages.
+
+## 26 November — Guests and reviewers
+
+- Guests use the real app: browse journeys and plan a route before signing up.
+- A visible human check on sign-in; compact route search.
+- Reviewer queue for reports, and Terms and Privacy version 2.
+
+## 25 November — Public release
+
+- First public release on a dedicated Mumbai Supabase project.
+- Journey Planner redesign, road-route matching and server-side safety enforcement.
+
+## October — Foundations
+
+- Route-aware matching on PostGIS, journey lifecycle, requests and acceptance with race-safe capacity checks.
+- Trip Rooms with Realtime that is never trusted as state.
+- Anonymous identities, staged identity reveal, audience restrictions (students only, same institution, women only).
+- Safety: trusted contacts, check-ins, blocking, reporting, appeals.
+- Account data download and deletion, Hoppie the rabbit guide, performance work on Discover, and a security hardening pass.
