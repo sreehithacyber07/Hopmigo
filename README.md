@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="Hopmigo logo and Hoppie, the Hopmigo rabbit guide" width="100%">
+  <img src="assets/brand/banner.png" alt="Hopmigo logo" width="100%">
 </p>
 
 <h3 align="center">Find people nearby already going your way.</h3>
