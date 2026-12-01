@@ -2,6 +2,11 @@
 
 Notable product releases. Dates are in 2026. The production source code is private, so entries describe what changed for people using Hopmigo.
 
+## 1 December — Smoother Quick Tour, theme-aware route picture
+
+- **Quick Tour as one view.** Moving between Choose, Match, Request and Coordinate no longer reloads the tour, scrolls the page or moves the header, progress and buttons. Stages fade through in 250 ms, quick taps all count, and the practice choice is kept when going back.
+- **Route picture follows the theme.** The route-matching picture on How it works is drawn on a cream map in the light theme instead of a dark panel.
+
 ## 1 December — Day and night landscapes, steadier page loads
 
 - **Two living landscapes.** *Morning Meadow* (light) and *Autumn Moonlight* (dark) sit behind the landing page, sign-in, the Quick Tour, every app page and the information pages: drifting mist and cloud, a moon and town lights by night, grass and leaves on canvas. One instance per theme is mounted once and never restarts between pages; it pauses when hidden, off screen, under reduced motion or data saving, and can be switched off in Settings.
@@ -17,7 +22,7 @@ Notable product releases. Dates are in 2026. The production source code is priva
 - **How it works** now holds the product explanation in one place: where Hopmigo is useful, ways to start, Discover modes, route matching with time flexibility, request and acceptance, coordinating together, Smart Pools and Journey Watch. An unsupported match percentage was removed.
 - **One site menu**: nine destinations in three groups, meaningful icons, the current page marked, keyboard and Escape support, and a phone drawer.
 - **Home in one action** from every page through a breadcrumb; redirects no longer leave Back traps; new pages open at the top and Back restores your place.
-- **Distinct page designs** for Safety & privacy, Account & data, Help (with search and troubleshooting), Contact (only real channels) and the policies (version, date, contents). See [docs/PUBLIC_EXPERIENCE.md](docs/PUBLIC_EXPERIENCE.md).
+- **Distinct page designs** for Safety & privacy, Account & data, Help (with search and troubleshooting), Contact (only real channels) and the policies (version, date, contents). See [docs/PUBLIC_EXPERIENCE.md](docs/product/public-experience.md).
 
 ## 30 November — Journey details, responsive system, public site
 

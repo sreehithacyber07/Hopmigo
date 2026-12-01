@@ -1,137 +1,150 @@
 <p align="center">
-  <img src="assets/brand/banner.png" alt="Hopmigo logo" width="100%">
+  <img src="assets/brand/banner.png" alt="Hopmigo" width="100%">
 </p>
 
 <h3 align="center">Find people nearby already going your way.</h3>
 
 <p align="center">
-  <a href="https://hopmigo.vercel.app"><img alt="Live at hopmigo.vercel.app" src="https://img.shields.io/badge/live-hopmigo.vercel.app-1f6b3a?style=flat-square"></a>
-  <img alt="Status: public, free, early" src="https://img.shields.io/badge/status-early%20public%20release-c9e86a?style=flat-square&labelColor=1d3b2a">
-  <img alt="Source: private" src="https://img.shields.io/badge/source-private-555?style=flat-square">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white">
-  <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca?style=flat-square&logo=react&logoColor=white">
-  <img alt="Supabase and PostGIS" src="https://img.shields.io/badge/Supabase-Postgres%20%2B%20PostGIS-3ecf8e?style=flat-square&logo=supabase&logoColor=white">
+  A mobile-first web app that helps adults in India share everyday journeys (airport cabs, station autos, campus carpools) with people already heading the same way, while staying anonymous until both sides agree.
 </p>
 
-> **About this repository.** It documents Hopmigo's product, architecture and engineering decisions with real screenshots and diagrams. The application's source code is private and is **not** included here, so there are no install or run instructions.
+<p align="center">
+  <a href="https://hopmigo.vercel.app"><img alt="Live at hopmigo.vercel.app" src="https://img.shields.io/badge/live-hopmigo.vercel.app-1f6b3a?style=flat-square"></a>
+  <img alt="Status: early public release" src="https://img.shields.io/badge/status-early%20public%20release-c9e86a?style=flat-square&labelColor=1d3b2a">
+  <img alt="TypeScript strict" src="https://img.shields.io/badge/TypeScript-strict-3178c6?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="React 19" src="https://img.shields.io/badge/React-19-149eca?style=flat-square&logo=react&logoColor=white">
+  <img alt="Supabase, Postgres and PostGIS" src="https://img.shields.io/badge/Supabase-Postgres%20%2B%20PostGIS-3ecf8e?style=flat-square&logo=supabase&logoColor=white">
+  <img alt="Tests: 1,978 passing" src="https://img.shields.io/badge/tests-1%2C978%20passing-1f6b3a?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="https://hopmigo.vercel.app"><b>Live app</b></a> ·
+  <a href="#product-tour"><b>Product tour</b></a> ·
+  <a href="docs/README.md"><b>Documentation</b></a> ·
+  <a href="#contact"><b>Contact</b></a>
+</p>
+
+<p align="center">
+  <img src="assets/screens/landing.png" alt="The Hopmigo landing page: Find people going your way" width="100%">
+</p>
+
+> [!NOTE]
+> This repository is the public showcase for Hopmigo: product, architecture and engineering decisions, with real screenshots and diagrams. The application source code is private, so there are no install or run instructions.
 
 ## Contents
 
-- [What Hopmigo is](#what-hopmigo-is)
-- [See it in action](#see-it-in-action)
-- [Day and night](#day-and-night)
-- [Features](#features)
-- [How route matching works](#how-route-matching-works)
-- [Tech stack](#tech-stack)
+- [Why Hopmigo](#why-hopmigo)
+- [How it works](#how-it-works)
+- [Product tour](#product-tour)
+- [Privacy by design](#privacy-by-design)
+- [Route matching](#route-matching)
 - [Architecture](#architecture)
-- [Security and privacy](#security-and-privacy)
-- [Engineering challenges](#engineering-challenges)
-- [Testing and performance](#testing-and-performance)
-- [Design system](#design-system)
+- [Tech stack](#tech-stack)
+- [Security](#security)
+- [Engineering highlights](#engineering-highlights)
+- [Quality](#quality)
 - [Documentation](#documentation)
-- [Roadmap](#roadmap)
-- [Contact](#contact)
-- [Creator](#creator)
-- [Licence](#licence)
+- [Roadmap](#roadmap) · [Contact](#contact) · [Creator](#creator) · [Licence](#licence)
 
-## What Hopmigo is
+## Why Hopmigo
 
-Hopmigo is a mobile-first web app for adults (18+) in India who want to share a journey with someone already heading the same way: a cab to the airport, an auto to the station, a carpool to campus or across the city. Students, working professionals and everyone else use the same app; institution details are optional.
+**The problem.** Every day, many people make the same trip at the same time: to the airport before a 6 AM flight, from a hostel to the railway station, across the city to the same campus. Most of them travel alone and pay the full fare, because the usual ways to find a companion are noisy group chats or asking strangers, where sharing a phone number is the price of entry.
 
-The core loop is **Discover → Post → Match → Request → Accept → Chat → Go → Complete**.
+**The idea.** Hopmigo shows you journeys already planned near you, lets you ask to join one, and opens a group chat only once the organizer has accepted you. Nobody learns your name before that, and nobody ever learns your phone number, email or where you live.
 
-- **Anonymous until accepted.** Before acceptance, travellers see a generated animal identity, confirmed-email status, category, a broad age range and approved trust indicators. Names appear only inside an accepted group. Email, phone numbers and home areas are never shown to other travellers.
-- **No direct messages before acceptance.** Conversation happens only in a Trip Room, which opens to accepted members.
-- **People, not vehicles.** Hopmigo doesn’t supply vehicles or drivers, take payments or guarantee anyone’s conduct. Each group arranges its own transport; fare estimates are optional.
+**What Hopmigo is not.** It connects people, not vehicles. Hopmigo doesn’t supply drivers, take payments or guarantee anyone’s conduct. Each group arranges its own transport and agrees costs together; fare estimates are optional and only informational. It is free to use.
 
-More: [docs/PRODUCT_OVERVIEW.md](docs/PRODUCT_OVERVIEW.md).
-
-## See it in action
-
-> Product screenshots were captured from an isolated local demonstration environment using fictional traveller profiles, illustrative conversations and real Bengaluru locations. No private production user data is shown.
-
-| Organizer flow | Quick Tour (guests) | On a phone |
-|---|---|---|
-| ![Discover, journey details, requests and the Trip Room](assets/gifs/host-journey-flow.gif) | ![Quick Tour practice steps](assets/gifs/quick-tour.gif) | ![Discover, journey details and Trip Room on a phone](assets/gifs/phone-flow.gif) |
-
-All 47 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
-
-## Day and night
-
-Hopmigo has two living landscapes, drawn in SVG and canvas rather than video: **Morning Meadow** in light mode (sun, drifting mist, hills, routes and grass) and **Autumn Moonlight** in dark mode (a still moon behind drifting cloud, a town with lit windows, an autumn tree and falling leaves). One scene per theme is mounted once and keeps running across every page without restarting; it stops when the tab is hidden or the scene is off screen, under reduced motion or data saving, or when *Moving scenery* is switched off. Surfaces above it are translucent glass with solid fallbacks under reduced transparency.
-
-<p align="center"><img src="assets/gifs/day-and-night.gif" alt="The landing page and sign-up, crossfading between the dark and light landscapes" width="85%"></p>
-
-| Autumn Moonlight (dark) | Morning Meadow (light) |
+| Who it is for | Typical journeys |
 |---|---|
-| ![The landing page in dark mode](assets/screenshots/27-public-home-desktop.png) | ![The landing page in light mode](assets/screenshots/40-public-home-light-desktop.png) |
-| ![Sign up in dark mode](assets/screenshots/42-sign-in-dark-desktop.png) | ![Sign up in light mode](assets/screenshots/41-sign-in-light-desktop.png) |
-| ![Discover in dark mode](assets/screenshots/03-discover-list-desktop.png) | ![Discover in light mode](assets/screenshots/43-discover-light-desktop.png) |
+| Students | Campus commutes, hostel-to-station runs, trips home at the end of term |
+| Working professionals | Office commutes, early airport cabs, late-night returns |
+| Everyone 18+ | Concerts, matches, weekend getaways, hospital visits |
 
-Moving between pages never shows unstyled scenery, a flash of the other theme or a full-screen loader, and public pages crossfade. A full load into an app page can still show one frame of the theme's background colour before the page appears. This is checked frame by frame in both themes before each release.
+Institution details are optional. They matter only when an organizer limits a journey to students or to their own institution.
 
-## Features
+## How it works
 
-**Discover journeys near you** — by destination or *on my way* along your route, as a stack, list or destination-cluster map. Other organizers’ pickups stay coarse (“Around Bengaluru”).
+| | Step | What happens |
+|:-:|---|---|
+| 1 | **Discover** | Browse journeys near you by destination, or *on my way* along your own route, as a list, a stack or a map of destinations. |
+| 2 | **Post** | Nothing fits? Publish your own journey in four steps: where, when, who can join, review. |
+| 3 | **Match** | Journeys whose road route passes your pickup and drop-off are labelled *full route*, *on your way* or *small detour*. |
+| 4 | **Request** | Ask to join. The organizer sees an animal identity and trust indicators, never your name. |
+| 5 | **Accept** | The organizer accepts or declines. Capacity and eligibility are checked again on the server. |
+| 6 | **Chat** | A private Trip Room opens for accepted members only. There are no direct messages. |
+| 7 | **Go** | Travel together, with optional check-ins and trusted contacts. |
+| 8 | **Complete** | Close the journey and leave optional feedback for the group. |
 
-![Discover list](assets/screenshots/03-discover-list-desktop.png)
+## Product tour
 
-**Journey details** — status, route, facts, a capacity bar with pending places, and an optional fare estimate split across accepted members.
+<p align="center">
+  <img src="assets/demo/journey-flow.gif" alt="Discover, journey details, a join request and the Trip Room" width="100%">
+</p>
 
-![Journey details](assets/screenshots/04-journey-details-desktop.png)
+| Home | Discover |
+|---|---|
+| ![Home: greeting, destination search and quick actions](assets/screens/home.png) | ![Discover: journeys near you with animal identities, departure, seats and distance](assets/screens/discover-list.png) |
+| A greeting, a destination search and the three things you can do next. | Journeys near you. Other organizers’ pickups stay coarse, such as “Around Bengaluru”. |
 
-**Requests stay anonymous** — the organizer sees an animal identity and trust indicators, then accepts or declines. Capacity and eligibility are re-checked on the server.
+| Destination map | Journey details |
+|---|---|
+| ![Discover map showing destination clusters](assets/screens/discover-map.png) | ![Journey details with route, facts and capacity](assets/screens/journey-details.png) |
+| Where people are heading, as rounded clusters. Never people, never live positions. | Route, departure, flexibility, transport, a capacity bar with pending places and an optional fare estimate. |
 
-![Travel group and an incoming request](assets/screenshots/06-journey-requests-desktop.png)
+| Join requests | Trip Room |
+|---|---|
+| ![Travel group and an anonymous join request](assets/screens/join-requests.png) | ![Trip Room: a private group chat](assets/screens/trip-room.png) |
+| The organizer sees an animal identity and trust indicators, then accepts or declines. | Real-time chat for accepted members, with quick replies for the day of travel. |
 
-**Trip Room** — a private real-time chat for accepted members, with quick replies for the day of travel.
+| Safety & privacy | Quick Tour |
+|---|---|
+| ![Safety centre with check-ins and trusted contacts](assets/screens/safety-centre.png) | ![Quick Tour comparing fictional matches](assets/screens/quick-tour.png) |
+| Check-ins, trusted contacts, blocking and reporting, with their limits stated plainly. | Guests practise the whole loop with fictional data before signing up. Nothing is saved or sent. |
 
-![Trip Room](assets/screenshots/07-trip-room-desktop.png)
-
-**The same journey, three viewers** — the server decides what each person receives.
-
-| Organizer | Accepted member | Signed-in non-member |
-|---|---|---|
-| ![Organizer view](assets/screenshots/04-journey-details-desktop.png) | ![Member view](assets/screenshots/17-member-view-desktop.png) | ![Non-member view](assets/screenshots/19-non-member-view-desktop.png) |
+**On a phone**
 
 | Home | Discover | Journey | Trip Room |
-|---|---|---|---|
-| ![Home on a phone](assets/screenshots/20-home-phone.png) | ![Discover on a phone](assets/screenshots/21-discover-list-phone.png) | ![Journey details on a phone](assets/screenshots/22-journey-details-phone.png) | ![Trip Room on a phone](assets/screenshots/23-trip-room-phone.png) |
+|:-:|:-:|:-:|:-:|
+| <img src="assets/screens/mobile/home.png" alt="Home on a phone" width="200"> | <img src="assets/screens/mobile/discover.png" alt="Discover on a phone" width="200"> | <img src="assets/screens/mobile/journey-details.png" alt="Journey details on a phone" width="200"> | <img src="assets/screens/mobile/trip-room.png" alt="Trip Room on a phone" width="200"> |
 
-**Also built:** day and night landscapes with glass surfaces; passwordless email sign-in with a visible human check; a four-step Journey Planner with map pins named by reverse geocoding; audience options (students only, same institution, women only); Inbox and trip history; trusted contacts, check-ins, blocking, reporting, a reviewer queue and appeals; data download and account deletion; Hoppie, an animated rabbit guide; a guest mode and an interactive Quick Tour with fictional practice data.
+**Morning Meadow**
 
-Full list: [docs/FEATURES.md](docs/FEATURES.md).
+<p align="center">
+  <img src="assets/screens/morning-meadow.png" alt="The Morning Meadow theme on the landing page" width="100%">
+</p>
 
-## How route matching works
+Hopmigo has two living landscapes drawn in SVG and canvas, not video. *Morning Meadow* (above) has sun, drifting mist, hills and grass; *Autumn Moonlight*, used in the screens before it, has a moon behind drifting cloud, a town with lit windows and falling leaves. The scene is mounted once and keeps running across pages. It pauses when the tab is hidden, under reduced motion or data saving, or when switched off in Settings.
 
-Matching uses the journey's **stored road route**, not straight-line distance. A traveller's pickup and drop-off are projected onto the route line with PostGIS (`ST_LineLocatePoint`). The drop-off must come after the pickup, and each point must lie within 1.5 km of the road. Each accepted fit gets one label: **full-route**, **on-your-way** or **small detour**. No percentages are shown.
+> Screenshots come from an isolated demonstration environment with fictional travellers and real Bengaluru places. No production user data is shown.
 
-| Accepted | |
+## Privacy by design
+
+People decide who learns their name, and nobody learns their contact details or where they live. Every rule is enforced by the database, not by hiding things in the interface.
+
+| Who is looking | What they can see |
+|---|---|
+| A guest browsing | Journey-scoped animal identities, departure window, seats, transport and coarse areas |
+| A signed-in traveller | Animal identity, confirmed-email status, category, broad age range and approved trust indicators |
+| The organizer, on a request | The requester’s animal identity and trust indicators only |
+| An accepted member | The group’s names, the Trip Room and the fare estimate |
+| **Nobody, ever** | Email address, phone number, home PIN or location, legal name, verification documents |
+
+Organizers can also limit a journey to students, their own institution, or women only (based on the traveller’s stored profile). These limits are checked on the server when someone requests and again when they are accepted. More in [Safety and privacy](docs/security/safety-and-privacy.md).
+
+## Route matching
+
+Matching uses each journey’s **stored road route**, not straight-line distance. A traveller’s pickup and drop-off are projected onto the route with PostGIS (`ST_LineLocatePoint`): the drop-off must come after the pickup, and both must lie within 1.5 km of the road. Each accepted fit gets one plain label (*full route*, *on your way* or *small detour*) instead of an invented percentage.
+
+| Matches | |
 |---|---|
 | ![Full-route match](assets/diagrams/match-full-route.svg) | ![On-your-way match](assets/diagrams/match-on-your-way.svg) |
 | ![Join along the way](assets/diagrams/match-join-along.svg) | ![Leave early](assets/diagrams/match-leave-early.svg) |
 
-| Rejected | |
+| Not a match | |
 |---|---|
-| ![Opposite direction is rejected](assets/diagrams/match-opposite-direction.svg) | ![A large detour is rejected](assets/diagrams/match-detour-rejected.svg) |
+| ![Opposite direction](assets/diagrams/match-opposite-direction.svg) | ![Large detour](assets/diagrams/match-detour-rejected.svg) |
 
-The full rules (labels, detour estimate, timing slack and public-transport limits) are in [docs/ROUTE_MATCHING.md](docs/ROUTE_MATCHING.md).
-
-## Tech stack
-
-| Layer | Technology | Used for |
-|---|---|---|
-| UI | React 19, TypeScript (strict), React Router | Single-page app |
-| Build | Vite 8, Tailwind CSS 4 | Bundling and utility CSS alongside semantic design tokens |
-| Components | Base UI, Lucide and Hugeicons icons, Motion, GSAP | Accessible primitives, icons and restrained animation |
-| Type | Geist | The only typeface |
-| Maps | MapLibre GL JS, OpenFreeMap tiles | Destination-cluster map (no personal locations) |
-| Places and routing | Geoapify, called only from a Supabase Edge Function | Place search and road routes; the key never reaches the browser |
-| Backend | Supabase: Postgres, PostGIS, Auth, Realtime, Edge Functions (Deno) | Data, authorisation, matching and live updates |
-| Abuse protection | Cloudflare Turnstile | Human check before sign-in codes are sent |
-| Validation | Zod | Typed boundaries |
-| Hosting | Vercel (static app and pre-rendered public pages); Supabase in Mumbai (`ap-south-1`) | Production |
-| Testing | Vitest, Testing Library, jsdom, axe-core, Playwright, SQL assertion suites | Unit, component, accessibility, browser and database tests |
+The full rules, including detour estimates, timing slack and public-transport limits, are in [Route matching](docs/engineering/route-matching.md).
 
 ## Architecture
 
@@ -166,53 +179,60 @@ flowchart LR
   SPA --> Tiles
 ```
 
-The browser never holds a secret. It calls authenticated RPCs, which re-check identity, eligibility and membership in the database. Realtime carries only opaque "something changed" events. Clients then refetch through the same row-level-security checks, so a Realtime message can never grant access.
+- **The database is the authority.** The browser holds only a publishable key and the user’s session. Reads and writes go through authenticated RPCs that re-check identity, eligibility and membership in SQL.
+- **Realtime is a hint, never state.** It carries opaque “something changed” events. Clients refetch through the same row-level-security checks, so a Realtime message can never grant access.
+- **Third-party keys stay server-side.** Place search and routing go through an Edge Function, so the Geoapify key never reaches the browser.
 
-Nine more diagrams are in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md):
+Nine flow diagrams (journey lifecycle, request and acceptance, sign-in, identity reveal, the route Discover pipeline, authorisation layers, Realtime, environments, moderation) are in [Architecture](docs/engineering/architecture.md).
 
-1. Journey lifecycle
-2. Request and acceptance
-3. Sign-in with the human check
-4. Identity reveal stages
-5. Route Discover pipeline
-6. Authorisation layers
-7. Realtime invalidation
-8. Deployment and environments
-9. Moderation and appeals
+## Tech stack
 
-## Security and privacy
-
-- **Row-level security on every exposed table.** Denied-access tests run with real JWTs.
-- **Authorisation happens on the server.** Age, confirmed email, complete profile, women-only, same-institution, students-only, blocking, capacity and membership are all checked in SQL. UI filtering and client-editable JWT claims never grant access.
-- **No secrets in the browser.** Service-role keys, the Geoapify key and the Turnstile secret live only in Supabase. A secret scan runs before every release, and the deploy script refuses pages whose inline scripts don't match the Content Security Policy.
-- **Location privacy.** There is no live GPS and no precise pickup point in public projections. Public maps show rounded destination clusters only.
-- **Localhost can never send real sign-in email.** Local development uses a local Supabase stack and a captured mailbox.
-
-More detail: [docs/SECURITY_ARCHITECTURE.md](docs/SECURITY_ARCHITECTURE.md), [docs/SAFETY_AND_PRIVACY.md](docs/SAFETY_AND_PRIVACY.md) and [docs/AUTHENTICATION.md](docs/AUTHENTICATION.md). To report a problem, see [SECURITY.md](SECURITY.md).
-
-## Engineering challenges
-
-Some of the hard problems, each described in [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md):
-
-- Route-aware matching that stays fast and private (PostGIS prefilter, then exact fit).
-- Race-safe acceptance under concurrent requests (ordered locks and idempotent retries).
-- Realtime that is never trusted as state.
-- A floating mascot that stays put while the page scrolls, and can be dragged anywhere on the screen.
-- Honest copy: every claim in the interface matches what the server actually enforces.
-- One journey card for every viewer, filled only with what the server sends that viewer.
-- A responsive layout from 320 px to 4K without overflow hacks.
-
-## Testing and performance
-
-Figures from runs on 30 Nov – 1 Dec 2026. Nothing is estimated, and no coverage percentage is published because none is measured.
-
-| Suite | Result |
+| Layer | Technology |
 |---|---|
-| Unit and component tests (Vitest, Testing Library, axe-core) | 1,976 tests in 211 files, all passing |
-| Lint and type check | ESLint with zero warnings; `tsc -b` clean |
-| Production build and secret scan | 210 files scanned, nothing forbidden found |
+| Frontend | React 19, TypeScript (strict), React Router, Vite 8, Tailwind CSS 4 with semantic design tokens |
+| UI | Base UI primitives, Lucide and Hugeicons, Motion and GSAP for restrained animation, Geist type |
+| Maps | MapLibre GL JS with OpenFreeMap tiles (destination clusters only) |
+| Places and routing | Geoapify, called only from a Supabase Edge Function |
+| Backend | Supabase: Postgres, PostGIS, Auth, Realtime, Edge Functions (Deno) |
+| Abuse protection | Cloudflare Turnstile before any sign-in code is sent |
+| Validation | Zod at typed boundaries |
+| Hosting | Vercel for the app and pre-rendered public pages; Supabase in Mumbai (`ap-south-1`) |
+| Testing | Vitest, Testing Library, jsdom, axe-core, Playwright, SQL assertion suites |
+
+More detail in [Tech stack](docs/engineering/tech-stack.md).
+
+## Security
+
+- **Row-level security on every exposed table**, verified with denied-access tests that use real JWTs.
+- **Server-side authorisation.** Age, confirmed email, complete profile, audience limits, blocks, capacity and membership are all checked in SQL. UI filtering and client-editable JWT claims never grant access.
+- **Race-safe acceptance.** Concurrent acceptances for the last seat are resolved with ordered locks and idempotent retries.
+- **No secrets in the browser.** Service-role keys, the Geoapify key and the Turnstile secret live only on the server. Every release is scanned for secrets, and deploys are refused when an inline script doesn’t match the Content Security Policy.
+- **No live location.** There is no GPS tracking and no precise pickup in public data; public maps show rounded destination clusters.
+- **Passwordless sign-in** with one-time email codes behind a visible human check. Local development can never send real sign-in email.
+
+Details: [Security architecture](docs/security/architecture.md) · [Authentication](docs/security/authentication.md) · [Reporting a problem](SECURITY.md).
+
+## Engineering highlights
+
+- **Route-aware matching that stays fast and private:** a PostGIS prefilter, then an exact fit on road geometry, without exposing anyone’s pickup.
+- **One journey card for every viewer,** filled only with what the server sends that viewer, so a guest, a member and the organizer never see more than they should.
+- **Honest interface copy:** every claim in the product matches what the server enforces, and unsupported numbers were removed.
+- **One layout from 320 px phones to 4K screens** with container queries, safe areas and 44 px touch targets, and no overflow hacks.
+- **A persistent animated landscape** that is mounted once, never restarts between pages and pauses when hidden.
+- **A Quick Tour that feels like one view:** stages fade through without remounting, scrolling or moving the controls, verified with frame-by-frame recordings.
+- **Hoppie,** an original rabbit guide that can be dragged anywhere, resized or hidden, and steps aside while a dialog is open.
+
+The hard parts are written up in [Engineering challenges](docs/engineering/challenges.md).
+
+## Quality
+
+| Check | Latest result |
+|---|---|
+| Unit, component and accessibility tests (Vitest, Testing Library, axe-core) | 1,978 tests in 212 files, all passing |
+| Lint and types | ESLint with zero warnings; `tsc -b` clean |
+| Release scan | Every production build scanned for secrets; nothing found |
 | Responsive geometry (13 viewports, 320 × 568 to 3840 × 2160) | 396 of 396 route × viewport checks clean |
-| API identity-privacy check (guest, non-member, member) | 19 of 19 passing |
+| API identity privacy (guest, non-member, member) | 19 of 19 passing |
 | Production guest suite on hopmigo.vercel.app | 180 of 180 passing |
 
 | Page (production) | Phone LCP ¹ | Desktop LCP | CLS |
@@ -221,52 +241,33 @@ Figures from runs on 30 Nov – 1 Dec 2026. Nothing is estimated, and no coverag
 | How it works | 2.5 s | 0.29 s | ≤ 0.024 |
 | Discover (guest) | 4.4 s | 0.88 s | 0.000 |
 
-¹ 4× CPU slowdown, 9 Mbps, 150 ms round trip. Details: [docs/TESTING.md](docs/TESTING.md) and [docs/PERFORMANCE.md](docs/PERFORMANCE.md).
-
-## Design system
-
-Hopmigo uses semantic colour tokens (warm cream and deep forest, with a lime accent), one Geist type scale, 44px minimum touch targets, visible keyboard focus and motion that respects reduced-motion settings. Information pages follow written rules: no default cards, one-line rows with icons, details behind disclosures, and truthful counts. See [docs/DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md).
+¹ 4× CPU slowdown, 9 Mbps, 150 ms round trip. Every figure is measured; nothing is estimated. See [Testing](docs/engineering/testing.md) and [Performance](docs/engineering/performance.md).
 
 ## Documentation
 
-| Document | What it covers |
-|---|---|
-| [PRODUCT_OVERVIEW](docs/PRODUCT_OVERVIEW.md) | Who Hopmigo is for, the loop, what makes it different |
-| [FEATURES](docs/FEATURES.md) | Everything that is built |
-| [SCREENSHOT_GALLERY](docs/SCREENSHOT_GALLERY.md) | 47 screenshots in both themes and 4 animated walkthroughs |
-| [ARCHITECTURE](docs/ARCHITECTURE.md) | System and flow diagrams |
-| [TECH_STACK](docs/TECH_STACK.md) | Libraries, services and versions |
-| [ROUTE_MATCHING](docs/ROUTE_MATCHING.md) | The matching rules in full |
-| [DATABASE_DESIGN](docs/DATABASE_DESIGN.md) | Sanitised data model, schemas and migrations |
-| [AUTHENTICATION](docs/AUTHENTICATION.md) | Passwordless sign-in and the human check |
-| [SECURITY_ARCHITECTURE](docs/SECURITY_ARCHITECTURE.md) | Authorisation, secrets and abuse protection |
-| [SAFETY_AND_PRIVACY](docs/SAFETY_AND_PRIVACY.md) | Staged identity, location privacy, API-level privacy checks |
-| [ENGINEERING_CHALLENGES](docs/ENGINEERING_CHALLENGES.md) | Hard problems and how they were solved |
-| [DESIGN_SYSTEM](docs/DESIGN_SYSTEM.md) | Tokens, type, information design, responsive rules |
-| [PUBLIC_EXPERIENCE](docs/PUBLIC_EXPERIENCE.md) | Public site structure, navigation, history rules, UX laws and the friction audit |
-| [TESTING](docs/TESTING.md) | What is tested and the latest results |
-| [PERFORMANCE](docs/PERFORMANCE.md) | Measured page performance |
-| [DEPLOYMENT](docs/DEPLOYMENT.md) | Environments and the release process |
-| [ROADMAP](docs/ROADMAP.md) | What is not built yet |
-| [CHANGELOG](CHANGELOG.md) | Release history |
-| [SECURITY](SECURITY.md) | How to report a problem |
+| Product | Engineering | Security |
+|---|---|---|
+| [Overview](docs/product/overview.md) | [Architecture](docs/engineering/architecture.md) | [Safety and privacy](docs/security/safety-and-privacy.md) |
+| [Features](docs/product/features.md) | [Tech stack](docs/engineering/tech-stack.md) | [Security architecture](docs/security/architecture.md) |
+| [Public experience](docs/product/public-experience.md) | [Route matching](docs/engineering/route-matching.md) | [Authentication](docs/security/authentication.md) |
+| [Design system](docs/product/design-system.md) | [Database design](docs/engineering/database-design.md) | [Security policy](SECURITY.md) |
+| [Roadmap](docs/product/roadmap.md) | [Engineering challenges](docs/engineering/challenges.md) | |
+| [Changelog](CHANGELOG.md) | [Testing](docs/engineering/testing.md) · [Performance](docs/engineering/performance.md) · [Deployment](docs/engineering/deployment.md) | |
 
 ## Roadmap
 
-See [docs/ROADMAP.md](docs/ROADMAP.md). In short: professional legal review of the Terms and Privacy Policy, and more coverage for places and routes. Nothing on the roadmap is presented as built.
+Next: a professional legal review of the Terms and Privacy Policy, wider place and route coverage, more languages and a custom domain. Nothing on the roadmap is presented as built. See the [roadmap](docs/product/roadmap.md).
 
 ## Contact
 
-Questions, feedback or a problem with the app: **[hopmigo.official@gmail.com](mailto:hopmigo.official@gmail.com)**. Please never send passwords, sign-in codes or identity documents by email. Security reports: see [SECURITY.md](SECURITY.md).
+Questions, feedback or a problem with the app: **[hopmigo.official@gmail.com](mailto:hopmigo.official@gmail.com)**. Please never send passwords, sign-in codes or identity documents by email. For security reports, see [SECURITY.md](SECURITY.md).
 
 ## Creator
 
-Hopmigo was conceived, designed and directed by **Sreehitha Madineedi**, who made the product decisions, set the privacy and safety rules, reviewed the work and tested it.
-
-It was built with AI-assisted development: much of the code, tests and documentation were written with **Claude Code** (Anthropic) under the creator’s direction and review.
+Hopmigo was conceived, designed and directed by **Sreehitha Madineedi**, who made the product decisions, set the privacy and safety rules, and reviewed and tested the work. It was built with AI-assisted development: much of the code, tests and documentation were written with **Claude Code** (Anthropic) under the creator’s direction and review.
 
 Hopmigo is an independent project. It is not affiliated with or endorsed by any university, institution or company named in examples, screenshots or place searches.
 
 ## Licence
 
-No licence has been granted. All rights are reserved by the creator. You may view this repository on GitHub, but copying or reusing its content or artwork requires permission.
+No licence is granted. All rights are reserved by the creator. You may view this repository on GitHub, but copying or reusing its content or artwork requires permission.
