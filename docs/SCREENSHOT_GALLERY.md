@@ -2,13 +2,15 @@
 
 > Product screenshots were captured from an isolated local demonstration environment using fictional traveller profiles, illustrative conversations and real Bengaluru locations. No private production user data is shown.
 
-All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). The line “Local demo operator · Fictional travelers” at the top of signed-in screens is shown only on the local demonstration stack.
+Screens 01–39 use the dark theme (Autumn Moonlight) and 40–47 the light theme (Morning Meadow), except 42, the dark sign-up kept for comparison. All are 1440 × 900 (desktop) or 390 × 844 (phone), with reduced motion so the scenery holds still. Development-only notes from the local stack are hidden. The human check in 41 and 42 runs on Cloudflare’s official test key, which adds its own “For testing only” line; the live site uses a real key.
 
 ## Animated walkthroughs
 
 | Organizer flow | Quick Tour | Phone |
 |---|---|---|
 | ![Discover, journey details, requests and Trip Room](../assets/gifs/host-journey-flow.gif) | ![Quick Tour practice steps](../assets/gifs/quick-tour.gif) | ![Discover, details and Trip Room on a phone](../assets/gifs/phone-flow.gif) |
+
+![Day and night: the landing page and sign-up in both landscapes](../assets/gifs/day-and-night.gif)
 
 ## Signed in: organizer (desktop)
 
@@ -52,9 +54,9 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 
 ![Trip history: completed journeys.](../assets/screenshots/10-journey-history-desktop.png)
 
-**11.** Journey Planner, step 1: where are you going?
+**11.** Post a trip, step 1 of 4: where are you going? (or plan privately instead)
 
-![Journey Planner, step 1: where are you going?](../assets/screenshots/11-post-journey-desktop.png)
+![Post a trip, step 1 of 4: where are you going? (or plan privately instead)](../assets/screenshots/11-post-journey-desktop.png)
 
 **12.** Journey Planner: private plans, companion search and journey watches.
 
@@ -112,9 +114,9 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 
 ![Inbox on a phone.](../assets/screenshots/24-inbox-phone.png)
 
-**25.** Journey Planner on a phone.
+**25.** Post a trip on a phone.
 
-![Journey Planner on a phone.](../assets/screenshots/25-post-journey-phone.png)
+![Post a trip on a phone.](../assets/screenshots/25-post-journey-phone.png)
 
 **26.** Profile on a phone.
 
@@ -173,3 +175,37 @@ All captures use the dark theme at 1440 × 900 (desktop) or 390 × 844 (phone). 
 **39.** Account & data: where each control lives, and the one action that needs signing in.
 
 ![Account & data: where each control lives, and the one action that needs signing in.](../assets/screenshots/39-account-data-desktop.png)
+
+## Light theme: Morning Meadow
+
+**40.** The landing page in light mode: Morning Meadow behind one promise and three choices.
+
+![The landing page in light mode: Morning Meadow behind one promise and three choices.](../assets/screenshots/40-public-home-light-desktop.png)
+
+**41.** Sign up in light mode: the meadow behind a frosted form, with the visible human check.
+
+![Sign up in light mode: the meadow behind a frosted form, with the visible human check.](../assets/screenshots/41-sign-in-light-desktop.png)
+
+**42.** Sign up in dark mode: the moon in the open sky beside the form.
+
+![Sign up in dark mode: the moon in the open sky beside the form.](../assets/screenshots/42-sign-in-dark-desktop.png)
+
+**43.** Discover in light mode: glass journey cards over the meadow.
+
+![Discover in light mode: glass journey cards over the meadow.](../assets/screenshots/43-discover-light-desktop.png)
+
+**44.** Trip Room in light mode, with a calmer veil behind the conversation.
+
+![Trip Room in light mode, with a calmer veil behind the conversation.](../assets/screenshots/44-trip-room-light-desktop.png)
+
+**45.** Home on a phone in light mode.
+
+![Home on a phone in light mode.](../assets/screenshots/45-home-light-phone.png)
+
+**46.** Quick Tour, step 1, in light mode: the practice panel follows the theme.
+
+![Quick Tour, step 1, in light mode: the practice panel follows the theme.](../assets/screenshots/46-quick-tour-light-desktop.png)
+
+**47.** The landing page on a phone in light mode.
+
+![The landing page on a phone in light mode.](../assets/screenshots/47-public-home-light-phone.png)

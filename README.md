@@ -19,6 +19,7 @@
 
 - [What Hopmigo is](#what-hopmigo-is)
 - [See it in action](#see-it-in-action)
+- [Day and night](#day-and-night)
 - [Features](#features)
 - [How route matching works](#how-route-matching-works)
 - [Tech stack](#tech-stack)
@@ -29,6 +30,7 @@
 - [Design system](#design-system)
 - [Documentation](#documentation)
 - [Roadmap](#roadmap)
+- [Contact](#contact)
 - [Creator](#creator)
 - [Licence](#licence)
 
@@ -52,7 +54,21 @@ More: [docs/PRODUCT_OVERVIEW.md](docs/PRODUCT_OVERVIEW.md).
 |---|---|---|
 | ![Discover, journey details, requests and the Trip Room](assets/gifs/host-journey-flow.gif) | ![Quick Tour practice steps](assets/gifs/quick-tour.gif) | ![Discover, journey details and Trip Room on a phone](assets/gifs/phone-flow.gif) |
 
-All 39 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
+All 47 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
+
+## Day and night
+
+Hopmigo has two living landscapes, drawn in SVG and canvas rather than video: **Morning Meadow** in light mode (sun, drifting mist, hills, routes and grass) and **Autumn Moonlight** in dark mode (a still moon behind drifting cloud, a town with lit windows, an autumn tree and falling leaves). One scene per theme is mounted once and keeps running across every page without restarting; it stops when the tab is hidden or the scene is off screen, under reduced motion or data saving, or when *Moving scenery* is switched off. Surfaces above it are translucent glass with solid fallbacks under reduced transparency.
+
+<p align="center"><img src="assets/gifs/day-and-night.gif" alt="The landing page and sign-up, crossfading between the dark and light landscapes" width="85%"></p>
+
+| Autumn Moonlight (dark) | Morning Meadow (light) |
+|---|---|
+| ![The landing page in dark mode](assets/screenshots/27-public-home-desktop.png) | ![The landing page in light mode](assets/screenshots/40-public-home-light-desktop.png) |
+| ![Sign up in dark mode](assets/screenshots/42-sign-in-dark-desktop.png) | ![Sign up in light mode](assets/screenshots/41-sign-in-light-desktop.png) |
+| ![Discover in dark mode](assets/screenshots/03-discover-list-desktop.png) | ![Discover in light mode](assets/screenshots/43-discover-light-desktop.png) |
+
+Moving between pages never shows unstyled scenery, a flash of the other theme or a full-screen loader, and public pages crossfade. A full load into an app page can still show one frame of the theme's background colour before the page appears. This is checked frame by frame in both themes before each release.
 
 ## Features
 
@@ -82,7 +98,7 @@ All 39 screens are in the [screenshot gallery](docs/SCREENSHOT_GALLERY.md).
 |---|---|---|---|
 | ![Home on a phone](assets/screenshots/20-home-phone.png) | ![Discover on a phone](assets/screenshots/21-discover-list-phone.png) | ![Journey details on a phone](assets/screenshots/22-journey-details-phone.png) | ![Trip Room on a phone](assets/screenshots/23-trip-room-phone.png) |
 
-**Also built:** passwordless email sign-in with a visible human check; a four-step Journey Planner with map pins named by reverse geocoding; audience options (students only, same institution, women only); Inbox and trip history; trusted contacts, check-ins, blocking, reporting, a reviewer queue and appeals; data download and account deletion; Hoppie, an animated rabbit guide; a guest mode and an interactive Quick Tour with fictional practice data.
+**Also built:** day and night landscapes with glass surfaces; passwordless email sign-in with a visible human check; a four-step Journey Planner with map pins named by reverse geocoding; audience options (students only, same institution, women only); Inbox and trip history; trusted contacts, check-ins, blocking, reporting, a reviewer queue and appeals; data download and account deletion; Hoppie, an animated rabbit guide; a guest mode and an interactive Quick Tour with fictional practice data.
 
 Full list: [docs/FEATURES.md](docs/FEATURES.md).
 
@@ -188,11 +204,11 @@ Some of the hard problems, each described in [docs/ENGINEERING_CHALLENGES.md](do
 
 ## Testing and performance
 
-Figures from runs on 30 Nov 2026. Nothing is estimated, and no coverage percentage is published because none is measured.
+Figures from runs on 30 Nov – 1 Dec 2026. Nothing is estimated, and no coverage percentage is published because none is measured.
 
 | Suite | Result |
 |---|---|
-| Unit and component tests (Vitest, Testing Library, axe-core) | 1,899 tests in 201 files, all passing |
+| Unit and component tests (Vitest, Testing Library, axe-core) | 1,976 tests in 211 files, all passing |
 | Lint and type check | ESLint with zero warnings; `tsc -b` clean |
 | Production build and secret scan | 210 files scanned, nothing forbidden found |
 | Responsive geometry (13 viewports, 320 × 568 to 3840 × 2160) | 396 of 396 route × viewport checks clean |
@@ -217,7 +233,7 @@ Hopmigo uses semantic colour tokens (warm cream and deep forest, with a lime acc
 |---|---|
 | [PRODUCT_OVERVIEW](docs/PRODUCT_OVERVIEW.md) | Who Hopmigo is for, the loop, what makes it different |
 | [FEATURES](docs/FEATURES.md) | Everything that is built |
-| [SCREENSHOT_GALLERY](docs/SCREENSHOT_GALLERY.md) | 39 screenshots and 3 animated walkthroughs |
+| [SCREENSHOT_GALLERY](docs/SCREENSHOT_GALLERY.md) | 47 screenshots in both themes and 4 animated walkthroughs |
 | [ARCHITECTURE](docs/ARCHITECTURE.md) | System and flow diagrams |
 | [TECH_STACK](docs/TECH_STACK.md) | Libraries, services and versions |
 | [ROUTE_MATCHING](docs/ROUTE_MATCHING.md) | The matching rules in full |
@@ -237,11 +253,15 @@ Hopmigo uses semantic colour tokens (warm cream and deep forest, with a lime acc
 
 ## Roadmap
 
-See [docs/ROADMAP.md](docs/ROADMAP.md). In short: a staffed support channel and contact address, professional legal review of the Terms and Privacy Policy, and more coverage for places and routes. Nothing on the roadmap is presented as built.
+See [docs/ROADMAP.md](docs/ROADMAP.md). In short: professional legal review of the Terms and Privacy Policy, and more coverage for places and routes. Nothing on the roadmap is presented as built.
+
+## Contact
+
+Questions, feedback or a problem with the app: **[hopmigo.official@gmail.com](mailto:hopmigo.official@gmail.com)**. Please never send passwords, sign-in codes or identity documents by email. Security reports: see [SECURITY.md](SECURITY.md).
 
 ## Creator
 
-Hopmigo was conceived, designed and directed by **Sreehitha**, who made the product decisions, set the privacy and safety rules, reviewed the work and tested it.
+Hopmigo was conceived, designed and directed by **Sreehitha Madineedi**, who made the product decisions, set the privacy and safety rules, reviewed the work and tested it.
 
 It was built with AI-assisted development: much of the code, tests and documentation were written with **Claude Code** (Anthropic) under the creator’s direction and review.
 

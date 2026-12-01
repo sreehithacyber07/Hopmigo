@@ -6,7 +6,7 @@ Hopmigo is tested at five levels. Figures come from runs on 30 Nov 2026 unless m
 
 Vitest with Testing Library and axe-core in jsdom. They cover matching presentation, forms, the Journey Planner, journey details, dialogs, preferences, safety counts, the Quick Tour, Hoppie geometry, accessibility helpers and more. One test proves the Quick Tour makes no network requests; another proves sidebar rail icons are named in a tooltip on keyboard focus.
 
-**Latest run:** 1,899 tests in 201 files, all passing. The gate (`npm run check`) also runs ESLint with zero warnings allowed and the production build.
+**Latest run (1 Dec 2026):** 1,976 tests in 211 files, all passing. The gate (`npm run check`) also runs ESLint with zero warnings allowed and the production build.
 
 ## 2. Database tests
 

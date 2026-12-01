@@ -2,6 +2,15 @@
 
 Notable product releases. Dates are in 2026. The production source code is private, so entries describe what changed for people using Hopmigo.
 
+## 1 December — Day and night landscapes, steadier page loads
+
+- **Two living landscapes.** *Morning Meadow* (light) and *Autumn Moonlight* (dark) sit behind the landing page, sign-in, the Quick Tour, every app page and the information pages: drifting mist and cloud, a moon and town lights by night, grass and leaves on canvas. One instance per theme is mounted once and never restarts between pages; it pauses when hidden, off screen, under reduced motion or data saving, and can be switched off in Settings.
+- **Translucent glass surfaces** over the scenery in both themes, with solid fallbacks under reduced transparency. Bars never paint opaque strips; the footer blends into the scene and is sized to its content.
+- **Steadier page loads.** No unstyled scenery, no flash of the other theme and no full-screen "Opening…" step on a normal load; public pages crossfade. A full load into an app page can still show one frame of the theme's background colour before the page appears. Checked frame by frame in both themes.
+- **Theme parity.** The Quick Tour practice panel, sign-in and every app page follow the chosen theme; sign-in keeps comfortable margins down to 320 px.
+- **Navigation.** A Home icon in the public header, Quick Tour and sign-in; Back leaves a page in one press and restores your place; the intro plays once per session and slides away into the landing page.
+- **Contact.** Hopmigo can now be reached at hopmigo.official@gmail.com (also on the Contact page).
+
 ## 30 November — Public experience rearchitecture
 
 - **Landing page** reduced to one promise and three choices: Explore journeys, Sign up and Sign in, all inside the first screen from 320 px phones to large displays.
