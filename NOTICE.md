@@ -39,4 +39,4 @@ The live app lists every library and service it uses, with licences, at [hopmigo
 
 ## Trademarks
 
-React, TypeScript, Supabase, PostgreSQL, PostGIS, Vercel, Cloudflare, Turnstile, MapLibre, OpenStreetMap, Geoapify, GSAP, Claude and Claude Code are trademarks of their respective owners. Their use here describes what Hopmigo is built with and implies no endorsement.
+React, TypeScript, Supabase, PostgreSQL, PostGIS, Vercel, Cloudflare, Turnstile, MapLibre, OpenStreetMap, Geoapify and GSAP are trademarks of their respective owners. Their use here describes what Hopmigo is built with and implies no endorsement.

@@ -289,4 +289,4 @@ Every figure says where it was measured. Lab numbers come from one machine; ther
 
 ## Creator
 
-Hopmigo is an independent product conceived, designed and built under the direction of **Sreehitha Madineedi**. Sreehitha made the product decisions, set the privacy, safety and security requirements, defined the architecture requirements and visual direction, tested each iteration and managed every release. The project combines product design, full-stack engineering, geospatial matching, privacy-first architecture and responsive interface design. It was built with AI-assisted development: much of the code, tests and documentation was written with **Claude Code** (Anthropic) under Sreehitha’s direction and review.
+Hopmigo is an independent product conceived, designed and built under the direction of **Sreehitha Madineedi**. Sreehitha made the product decisions, set the privacy, safety and security requirements, defined the architecture requirements and visual direction, tested each iteration and managed every release. The project combines product design, full-stack engineering, geospatial matching, privacy-first architecture and responsive interface design.
