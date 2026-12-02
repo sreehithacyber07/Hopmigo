@@ -50,3 +50,16 @@ Route Discover returns general journey cards and one label. It never returns ano
 ## Why it is fast
 
 A geometric prefilter (`ST_DWithin` on the route lines) cuts the candidates to at most 200 before the exact fit runs. Results are capped at 30 and ranked by fit, then timing, detour and departure. Routes come from the provider once, when a journey is planned, and are stored. No provider call is made per candidate.
+
+## Journey Planner compatibility score
+
+*Find companions* in the Journey Planner ranks published journeys for a **saved private plan**. It uses the same route geometry, but shows a single weighted score as a percentage:
+
+| Part | Weight |
+|---|---|
+| Timing | 35 % |
+| Destination | 30 % |
+| Route overlap | 25 % |
+| Preferences | 10 % |
+
+The score is rounded to a whole number. It is a ranking aid within one person’s results, not a prediction that a trip will work out. Smart Pools use a similar pairwise score, shown as *group compatibility*.

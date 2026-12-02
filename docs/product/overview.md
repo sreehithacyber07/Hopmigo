@@ -12,14 +12,14 @@
 | Working professionals | Office commutes, early airport cabs, late-night returns |
 | Everyone 18+ | Concerts, matches, weekend getaways, hospital visits, railway stations |
 
-Students, working professionals and everyone else use the same app. Institution details are optional; they only matter when a host limits a journey to students or to the same institution.
+Students, working professionals and everyone else use the same app. Institution details are optional; they only matter when an organizer limits a journey to students or to the same institution.
 
 ## The loop
 
 **Discover → Post → Match → Request → Accept → Chat → Go → Complete**
 
 1. **Discover** published journeys near you, by destination or *on my way* along your own route.
-2. **Post** your own journey in the Journey Planner if nothing fits.
+2. **Post** your own journey in four steps if nothing fits, or save a private plan in the Journey Planner and let Journey Watch or Smart Pools find companions.
 3. **Match.** Route matching ranks journeys whose stored road route passes your pickup and drop-off.
 4. **Request** to join. The request shows an animal identity, never your name.
 5. **Accept.** The organizer accepts or declines each request; capacity is re-checked on the server.
@@ -39,4 +39,4 @@ Students, working professionals and everyone else use the same app. Institution 
 
 Hopmigo is live at **https://hopmigo.vercel.app** as an early public release. The production source code is private; this repository documents the product and its engineering.
 
-Screens are shown in the [README](../../README.md#product-tour).
+Screens are shown in the [README](../../README.md#product-showcase).

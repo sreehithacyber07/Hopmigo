@@ -18,4 +18,4 @@ In scope: authorisation bypasses, exposure of names, email addresses, phone numb
 
 Out of scope: findings that need a compromised device, missing best-practice headers with no demonstrated impact, and anything on third-party services (Supabase, Vercel, Cloudflare, Geoapify).
 
-How Hopmigo is secured is described in [docs/SECURITY_ARCHITECTURE.md](docs/security/architecture.md).
+How Hopmigo is secured is described in [Security architecture](docs/security/architecture.md).

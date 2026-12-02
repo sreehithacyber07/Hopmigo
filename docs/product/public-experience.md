@@ -2,6 +2,8 @@
 
 How the public Hopmigo website is organised, how its navigation behaves, and the UX rules behind it (30 November 2026). The production source code is private; this page describes behaviour, not code.
 
+![The landing page in the dark theme: three choices (explore journeys, sign up, sign in) over the Autumn Moonlight landscape](../../assets/screens/desktop/landing.webp)
+
 ## One job per page
 
 | Page | Job | What it holds |
@@ -51,7 +53,7 @@ A fact lives on one page. Other pages link to it in a sentence instead of repeat
 | Progressive disclosure | The complete wording sits behind *details* disclosures |
 | Feedback | Help search announces how many answers match |
 
-Aesthetics never outrank truth: an earlier landing card showed a "92% match" that the product does not show to guests, so it was removed.
+Aesthetics never outrank truth: an earlier landing card showed a "92% match" as if it were a result for the visitor, so it was removed. Compatibility percentages appear in two places only: the Journey Planner, for a saved plan, and the Quick Tour, whose journeys are labelled as fictional practice.
 
 ## Friction fixed
 

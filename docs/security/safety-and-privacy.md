@@ -1,6 +1,6 @@
 # Safety and privacy
 
-Hopmigo’s privacy model is simple to state: **people decide who learns their name, and nobody learns their contact details or where they live.** Every rule below is enforced by the database, not by hiding things in the interface.
+Hopmigo’s privacy model in one line: **people decide who learns their name, and Hopmigo never shows other travellers their contact details or where they live.** The rules below are enforced by the database, not by hiding things in the interface.
 
 ## Identity is shared in stages
 
@@ -10,7 +10,7 @@ Hopmigo’s privacy model is simple to state: **people decide who learns their n
 | Signed in, not a member | Server-issued anonymous aliases (animal identity), confirmed-email status, category, broad age range and approved trust indicators |
 | Request sent | The organizer sees the requester’s animal identity and trust indicators only |
 | Accepted member | Names of the group’s members, the Trip Room and the fare estimate |
-| Never, to anyone | Email address, phone number, home PIN or home location, legal name, verification documents |
+| Never shown to other travellers | Email address, phone number, home PIN or home location, legal name, verification documents |
 
 The same journey therefore looks different to the organizer, an accepted member and a signed-in non-member: each receives a separate projection from the server, and nothing is hidden only in the interface.
 
@@ -42,8 +42,12 @@ A read-only privacy check (`qa-identity-privacy`) runs against the demonstration
 - **Audience restrictions** — students only, same institution, women only (from the stored, self-declared profile gender) — enforced on the server at request and acceptance.
 - **Honest limits.** The app states that Hopmigo is not an emergency service, provides no live tracking or emergency monitoring, does not supply vehicles or drivers, takes no payments and cannot guarantee anyone’s conduct. In an emergency in India, call 112.
 
+## What people share themselves
+
+These rules cover what the platform shows. Anything a person writes in a Trip Room or Smart Pool chat, such as a phone number or a meeting point, is shared by that person with the group. Hopmigo cannot un-share it.
+
 ## Not claimed
 
-- Age and gender are self-declared, not checked against government ID.
+- Age and gender are self-declared, not checked against government ID. A confirmed email is not identity verification.
 - No third-party security audit or penetration test has been performed.
 - No staffed support team or guaranteed response time exists yet.

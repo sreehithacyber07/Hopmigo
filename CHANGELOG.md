@@ -2,6 +2,19 @@
 
 Notable product releases. Dates are in 2026. The production source code is private, so entries describe what changed for people using Hopmigo.
 
+## 2 December — Showcase refresh (this repository only)
+
+- New dark-theme screenshots of every main screen, captured from an isolated demonstration stack with fictional travellers and real Bengaluru places. The light theme is kept as an optional comparison.
+- A dedicated [Hoppie](docs/product/hoppie.md) page, seven [engineering case studies](docs/engineering/challenges.md), expanded [architecture](docs/engineering/architecture.md) diagrams and a [NOTICE](NOTICE.md) file for third-party attribution.
+- Corrections: GSAP drives the landscapes, not the opening animation; compatibility percentages appear in the Journey Planner and the Quick Tour; performance figures now say where they were measured.
+- No change to the app, its deployment or its data.
+
+## 1 December (late) — Faster first screens
+
+- **Prerendered guest first screens.** Sign-in and Discover are prerendered for signed-out visitors and handed over to the app in one commit. In Lighthouse mobile lab runs of a local production build, first contentful paint fell from 3.3–3.5 s to 1.7–1.95 s. Largest contentful paint is 5.0–5.7 s in the same runs, because Hoppie, the largest element, arrives with the app.
+- **Fewer rendering delays.** Hoppie’s resting pose is hinted with each screen, avatars and poses are WebP, icons share one chunk, and decorative scenes wait until the page has loaded and the browser is idle.
+- **Steadier layout.** A compact phone menu with scroll lock and restore, hover styles only on hover-capable pointers, scenes sized to the large viewport height, and the Sign-in lane reserved from the first frame so Back no longer jumps.
+
 ## 1 December — Smoother Quick Tour, theme-aware route picture
 
 - **Quick Tour as one view.** Moving between Choose, Match, Request and Coordinate no longer reloads the tour, scrolls the page or moves the header, progress and buttons. Stages fade through in 250 ms, quick taps all count, and the practice choice is kept when going back.

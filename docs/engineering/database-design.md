@@ -55,7 +55,7 @@ erDiagram
 - **Public projections are views over these tables, not the tables themselves.** Discovery reads a coarse origin area, the destination, the departure time, capacity and anonymous identities. It never reads home areas or precise points.
 - **Money** is stored as whole paise. It is an estimate only; Hopmigo never processes a payment.
 - **Retention:** route segments for requests are deleted 30 days after departure, and 7 days after a journey is cancelled or expired, or after a request is declined or withdrawn.
-- The schema has grown through 99 forward-only migrations. Rollback scripts exist for the larger changes and were tested inside rolled-back transactions.
+- The schema has grown through 100 forward-only migrations. Rollback scripts exist for the larger changes and were tested inside rolled-back transactions.
 
 ## Schemas and access
 
@@ -71,5 +71,5 @@ erDiagram
 
 ## Migrations
 
-- The schema is built from about 100 ordered SQL migrations. Production changes are additive, applied with `supabase db push` after a dry run, and each release has a written rollback script.
+- The schema is built from 100 ordered SQL migrations. Production changes are additive, applied with `supabase db push` after a dry run, and each release has a written rollback script.
 - SQL assertion suites run against a local stack inside transactions that are rolled back; denied-access cases use real JWTs.

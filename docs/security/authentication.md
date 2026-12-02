@@ -1,6 +1,6 @@
 # Authentication
 
-Hopmigo has no passwords. People sign in with a one-time code sent to their email.
+Hopmigo has no passwords. People sign in with a one-time code sent to their email. Signing in proves control of an inbox; it is not identity verification.
 
 ## Sign-in flow
 
@@ -39,4 +39,4 @@ sequenceDiagram
 
 ## Redirects
 
-The Auth redirect list contains only `https://hopmigo.vercel.app/auth` and `/auth/**`.
+The Auth redirect allow-list contains only Hopmigo’s own addresses, so a sign-in link cannot send a session to another site.
